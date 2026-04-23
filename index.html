@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ashmitha M A | Secure Full-Stack Developer Portfolio"
+    />
+    <title>Ashmitha M A | Secure Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#home" class="brand">Ashmitha<span>.dev</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <p class="eyebrow">Bengaluru, India</p>
+            <h1>
+              Ashmitha M A
+              <span class="gradient-text typewriter"
+                >Building Secure, Scalable and Real-World Web Applications</span
+              >
+            </h1>
+            <p class="hero-intro">
+              Pre-final year Computer Science student passionate about secure full-stack systems,
+              cybersecurity solutions, and production-grade backend architectures.
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">Explore Projects</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+              <a href="#" class="btn btn-ghost" aria-label="Download Resume">Download Resume</a>
+            </div>
+          </div>
+          <div class="hero-card glass reveal">
+            <h3>Current Focus</h3>
+            <ul>
+              <li>Secure backend systems with zero-trust workflows</li>
+              <li>Authentication, authorization, and API hardening</li>
+              <li>Scalable full-stack app architecture</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container reveal">
+          <h2>About</h2>
+          <p class="section-copy">
+            I design and build security-first applications where robust authentication, resilient
+            backend systems, and real-world usability work together. I enjoy taking products from
+            idea to deployment, with a strong emphasis on threat-aware engineering.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container reveal">
+          <h2>Skills</h2>
+          <div class="skills-grid">
+            <article class="glass skill-card">
+              <h3>Programming</h3>
+              <div class="badges">
+                <span>☕ Java</span><span>💻 C</span><span>🟨 JavaScript</span>
+              </div>
+            </article>
+            <article class="glass skill-card">
+              <h3>Web</h3>
+              <div class="badges">
+                <span>🌐 HTML</span><span>🎨 CSS</span><span>⚛ React</span><span>🟩 Node.js</span
+                ><span>🧪 Flask</span>
+              </div>
+            </article>
+            <article class="glass skill-card">
+              <h3>Database</h3>
+              <div class="badges">
+                <span>🐬 MySQL</span><span>🐘 PostgreSQL</span><span>🗄 SQLite</span>
+              </div>
+            </article>
+            <article class="glass skill-card">
+              <h3>DevOps &amp; Tools</h3>
+              <div class="badges">
+                <span>🔧 Git</span><span>🐙 GitHub</span><span>🐳 Docker</span
+                ><span>🛠 Jenkins</span><span>☁ GCP</span><span>🌩 Azure</span>
+              </div>
+            </article>
+            <article class="glass skill-card">
+              <h3>Cybersecurity</h3>
+              <div class="badges">
+                <span>🐉 Kali Linux</span><span>📡 Wireshark</span><span>🛡 Burp Suite</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container reveal">
+          <div class="section-head">
+            <h2>Projects</h2>
+            <p>Security-focused systems with measurable real-world impact.</p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card glass">
+              <h3>Secure API Gateway</h3>
+              <p>
+                Centralized API security gateway built with Flask, JWT auth, attribute-based access
+                control, and Zero Trust Architecture.
+              </p>
+              <ul>
+                <li>Rate limiting: 5 requests / 10 seconds per IP</li>
+                <li>Real-time monitoring dashboard</li>
+                <li>PostgreSQL logging for audit trails</li>
+              </ul>
+              <div class="project-tags">
+                <span>Flask</span><span>JWT</span><span>PostgreSQL</span><span>Zero Trust</span>
+              </div>
+              <a href="#" class="btn btn-secondary small">View Project</a>
+            </article>
+
+            <article class="project-card glass">
+              <h3>Soochna (LMS)</h3>
+              <p>
+                Full-stack LMS with Node.js backend and React frontend, designed for fast,
+                role-aware collaboration.
+              </p>
+              <ul>
+                <li>Chatbot integration with 1-2 second latency</li>
+                <li>Multi-role authentication</li>
+                <li>Git-based team collaboration and reviews</li>
+              </ul>
+              <div class="project-tags">
+                <span>Node.js</span><span>React</span><span>Auth</span><span>LMS</span>
+              </div>
+              <a href="#" class="btn btn-secondary small">View Project</a>
+            </article>
+
+            <article class="project-card glass">
+              <h3>Numerify (EdTech Platform)</h3>
+              <p>
+                Learning platform with interactive STEM simulators and assessments, built for
+                practical classroom adoption.
+              </p>
+              <ul>
+                <li>Math and physics interactive simulators</li>
+                <li>Assessment modules with result tracking</li>
+                <li>Used by 100+ students and faculty</li>
+              </ul>
+              <div class="project-tags">
+                <span>Python</span><span>Flask</span><span>JavaScript</span><span>SQLite</span>
+              </div>
+              <a href="#" class="btn btn-secondary small">View Project</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work-now" class="section">
+        <div class="container reveal">
+          <h2>What I&apos;m Currently Working On</h2>
+          <div class="glass now-card">
+            <p>
+              Architecting secure backend modules for role-based systems, improving observability
+              for API security events, and refining scalable auth pipelines for real-world apps.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="github" class="section">
+        <div class="container reveal">
+          <h2>GitHub Snapshot</h2>
+          <div class="github-grid">
+            <a
+              class="glass github-card"
+              href="https://github.com/Ashmitha274"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <h3>GitHub Profile</h3>
+              <p>Explore repositories, security projects, and code contributions.</p>
+            </a>
+            <a
+              class="glass github-card"
+              href="https://github.com/Ashmitha274?tab=repositories"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <h3>Featured Repositories</h3>
+              <p>View full-stack and cybersecurity-focused project work.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="container reveal">
+          <h2>Achievements</h2>
+          <div class="glass timeline">
+            <p>🥇 1st Place - Hackcelerate 2025 (Academic workflow solution)</p>
+            <p>🥈 Runner-up - Code Conquest (Competitive coding contest)</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <div class="container reveal">
+          <h2>Education</h2>
+          <div class="glass edu-card">
+            <h3>Bachelor of Computer Science Engineering</h3>
+            <p>Vidyavardhaka College of Engineering</p>
+            <p><strong>CGPA:</strong> 9.20</p>
+            <p>
+              <strong>Relevant Coursework:</strong> DSA, OS, DBMS, CN, OOP, DevOps, Cybersecurity
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container reveal">
+          <h2>Contact</h2>
+          <div class="contact-grid">
+            <div class="glass contact-info">
+              <p><strong>Email:</strong> <a href="mailto:ashmithaambi@gmail.com">ashmithaambi@gmail.com</a></p>
+              <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/Ashmitha274" target="_blank" rel="noreferrer"
+                  >github.com/Ashmitha274</a
+                >
+              </p>
+              <p>
+                <strong>LinkedIn:</strong>
+                <a
+                  href="https://linkedin.com/in/ashmitha-m-a-9088b1291"
+                  target="_blank"
+                  rel="noreferrer"
+                  >linkedin.com/in/ashmitha-m-a-9088b1291</a
+                >
+              </p>
+            </div>
+            <form class="glass contact-form" id="contactForm">
+              <label>
+                Name
+                <input type="text" name="name" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="4" required></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Ashmitha M A</p>
+        <div class="socials">
+          <a href="https://github.com/Ashmitha274" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/ashmitha-m-a-9088b1291" target="_blank" rel="noreferrer"
+            >LinkedIn</a
+          >
+          <a href="mailto:ashmithaambi@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>
